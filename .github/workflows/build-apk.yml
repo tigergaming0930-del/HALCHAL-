@@ -24,9 +24,6 @@ jobs:
       - name: Setup Android SDK
         uses: android-actions/setup-android@v4
 
-      - name: Setup Gradle
-        uses: gradle/gradle-setup-action@v3
-
       - name: Restore debug keystore
         run: |
           if [ ! -f debug.keystore ] && [ -f debug.keystore.base64 ]; then
@@ -39,6 +36,9 @@ jobs:
             chmod +x gradlew
             ./gradlew :app:assembleDebug --no-daemon
           else
+            if ! command -v gradle >/dev/null 2>&1; then
+              sudo apt-get update && sudo apt-get install -y gradle
+            fi
             gradle :app:assembleDebug --no-daemon
           fi
 
@@ -55,3 +55,4 @@ jobs:
         with:
           name: Halchal-debug-apk
           path: app/build/outputs/apk/debug/app-debug.apk
+          
