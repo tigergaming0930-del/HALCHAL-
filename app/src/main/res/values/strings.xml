@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">Halchal</string>
+    <string name="brand_title">HALCHAL</string>
+    <string name="brand_tagline">STREET FOOD KA ASLI SWAAD</string>
+    <string name="brand_location">Tundla, Firozabad, UP</string>
+    <string name="status_open">OPEN</string>
+    <string name="status_closed">CLOSED</string>
+    <string name="nav_menu">Menu</string>
+    <string name="nav_cart">Cart</string>
+    <string name="nav_orders">Orders</string>
+    <string name="nav_owner">Owner</string>
+    <string name="search_hint">Search patties, momos, chowmein...</string>
+    <string name="empty_cart_title">Your plate is empty</string>
+    <string name="empty_cart_subtitle">Add crispy patties, steaming momos, or sizzling chowmein from the menu.</string>
+    <string name="empty_orders_title">No orders placed yet</string>
+    <string name="empty_orders_subtitle">Place an order from the menu to track live preparation status here.</string>
+</resources>

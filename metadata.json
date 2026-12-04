@@ -1,0 +1,8 @@
+{
+  "name": "Halchal",
+  "description": "Street food ordering app for Halchal (Tundla, Firozabad) with live Firestore sync, cart & UPI/QR checkout, real-time order tracking, and Owner Dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
